@@ -1,0 +1,79 @@
+{
+  "registry_version": "1.0.0",
+  "updated_at": "2026-03-14T14:00:00Z",
+  "base_url": "https://github.com/vitruvyan/vitruvyan-packages/releases/download",
+  "packages": {
+    "oculus-prime": {
+      "display_name": "Oculus Prime",
+      "description": "Universal perception service — 7 media agents + GDrive + APIRegistry for external data sources",
+      "type": "service",
+      "tier": "community",
+      "license_required": false,
+      "latest": null,
+      "versions": {}
+    },
+    "neural-engine": {
+      "display_name": "Neural Engine",
+      "description": "Pattern scoring and composite signal engine",
+      "type": "service",
+      "tier": "community",
+      "license_required": false,
+      "latest": null,
+      "versions": {}
+    },
+    "service-mcp": {
+      "display_name": "MCP Integration",
+      "description": "Model Context Protocol server for tool-use and function calling",
+      "type": "service",
+      "tier": "community",
+      "license_required": false,
+      "latest": null,
+      "versions": {}
+    },
+    "service-graph": {
+      "display_name": "LangGraph Orchestrator",
+      "description": "Cognitive pipeline orchestrator with domain-agnostic graph flow",
+      "type": "service",
+      "tier": "community",
+      "license_required": false,
+      "latest": null,
+      "versions": {}
+    },
+    "frontier-odoo": {
+      "display_name": "Vitruvyan Frontier — Odoo",
+      "description": "Frontier connector for Odoo ERP (invoices, orders, partners)",
+      "type": "extension",
+      "tier": "premium",
+      "license_required": true,
+      "latest": null,
+      "versions": {}
+    },
+    "frontier-sap": {
+      "display_name": "Vitruvyan Frontier — SAP",
+      "description": "Frontier connector for SAP S/4HANA",
+      "type": "extension",
+      "tier": "premium",
+      "license_required": true,
+      "latest": null,
+      "versions": {}
+    },
+    "frontier-salesforce": {
+      "display_name": "Vitruvyan Frontier — Salesforce",
+      "description": "Frontier connector for Salesforce CRM",
+      "type": "extension",
+      "tier": "premium",
+      "license_required": true,
+      "latest": null,
+      "versions": {}
+    },
+    "vertical-finance": {
+      "display_name": "Finance Vertical",
+      "description": "Domain plugin for financial analysis, portfolio management, and trading signals",
+      "type": "vertical",
+      "tier": "community",
+      "license_required": false,
+      "latest": null,
+      "versions": {}
+    }
+  }
+}
