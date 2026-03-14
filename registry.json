@@ -1,16 +1,23 @@
 {
   "registry_version": "1.0.0",
-  "updated_at": "2026-03-14T14:00:00Z",
+  "updated_at": "2026-03-14T18:00:00Z",
   "base_url": "https://github.com/vitruvyan/vitruvyan-packages/releases/download",
   "packages": {
     "oculus-prime": {
       "display_name": "Oculus Prime",
-      "description": "Universal perception service — 7 media agents + GDrive + APIRegistry for external data sources",
+      "description": "Multi-modal evidence ingestion — documents, images, CAD/BIM, geospatial, audio, video + Google Drive",
       "type": "service",
       "tier": "community",
       "license_required": false,
-      "latest": null,
-      "versions": {}
+      "manifest_name": "service-edge-oculus-prime",
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "release_tag": "service-edge-oculus-prime-v1.0.0",
+          "asset": "service-edge-oculus-prime-1.0.0.vit.tar.gz",
+          "sha256": "f0867895f5b4958b96101a4b6e7327cc3b78d1667eff3e38ba7cdb6c83f9a7b5"
+        }
+      }
     },
     "neural-engine": {
       "display_name": "Neural Engine",
