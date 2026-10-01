@@ -1,0 +1,96 @@
+{
+  "signatures": [
+    {
+      "keyid": "sha256:88f1f606d5b4e854fbb454bc0ef5e363fd05aee67010eee71507e8029f9950aa",
+      "sig": "1kcnes8rCp24ymmzz2UPpb1A4DA9tjUl0Eofrmu6WhQYEfvZNcfUV7djf0pIFaboxcrrEjqcrsBw+tB+7xhiBQ=="
+    }
+  ],
+  "signed": {
+    "channel": "public",
+    "expires": "2026-12-30T11:05:27.271692+00:00",
+    "packages": [
+      {
+        "channel": "public",
+        "id": "backup-local",
+        "license": "apache-2.0",
+        "requires": {
+          "packages": {},
+          "products": {
+            "orbis": ">=1.39,<2"
+          }
+        },
+        "sha256": "sha256:0fa44d67fdb5268c730c95c15c969820538b462be26aa4d058bdcc77c48e345c",
+        "size": 3823,
+        "summary": {
+          "config_keys": [
+            {
+              "name": "VIT_BACKUP_LOCAL_DIR",
+              "secret": false
+            }
+          ],
+          "data_owned": [],
+          "provides": {
+            "backends": 1,
+            "connectors": 0,
+            "graph_plugins": 0,
+            "knowledge": 0,
+            "limen": false,
+            "services": 0,
+            "vit_capabilities": 0
+          }
+        },
+        "title": {
+          "en": "Local disk backup",
+          "it": "Backup su disco locale"
+        },
+        "type": "backend",
+        "url": "https://vitruvyan.github.io/vitruvyan-packages/backup-local-0.1.0.vit",
+        "version": "0.1.0"
+      },
+      {
+        "channel": "public",
+        "id": "hello-connector",
+        "license": "apache-2.0",
+        "requires": {
+          "packages": {},
+          "products": {
+            "orbis": ">=1.39,<2"
+          }
+        },
+        "sha256": "sha256:590a9a69b05a0e6b1e3cf12e223d3ad543ced8c9cc0c016c17f6aca62538afee",
+        "size": 2404,
+        "summary": {
+          "config_keys": [
+            {
+              "name": "HELLO_GREETING",
+              "secret": false
+            },
+            {
+              "name": "HELLO_TOKEN",
+              "secret": true
+            }
+          ],
+          "data_owned": [],
+          "provides": {
+            "backends": 0,
+            "connectors": 1,
+            "graph_plugins": 0,
+            "knowledge": 0,
+            "limen": false,
+            "services": 0,
+            "vit_capabilities": 0
+          }
+        },
+        "title": {
+          "en": "Hello connector",
+          "it": "Connettore di prova \u00abhello\u00bb"
+        },
+        "type": "connector",
+        "url": "https://vitruvyan.github.io/vitruvyan-packages/hello-connector-0.1.0.vit",
+        "version": "0.1.0"
+      }
+    ],
+    "type": "index",
+    "version": 1790852727
+  }
+}

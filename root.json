@@ -1,0 +1,39 @@
+{
+  "signatures": [
+    {
+      "keyid": "sha256:607357564a982cafcc956386f5ada12625bca3bb28730464b7025f01d8bacd46",
+      "sig": "BSQlCfdiTzop5PVVFKvaDIy7XuTdJkHKcbRltG3ISZGFMftqPuLFP5P7oQrI/Vswj8JyfMbULJrb4gqdsdsPAA=="
+    }
+  ],
+  "signed": {
+    "expires": "2027-10-01T00:00:00+00:00",
+    "keys": {
+      "sha256:607357564a982cafcc956386f5ada12625bca3bb28730464b7025f01d8bacd46": {
+        "dev": false,
+        "public": "ttMYM8wvJd2qLAjf7RHVDYVJExGouuv+pgD4Pk7+igQ=",
+        "role": "root"
+      },
+      "sha256:88f1f606d5b4e854fbb454bc0ef5e363fd05aee67010eee71507e8029f9950aa": {
+        "dev": false,
+        "public": "K3XpV2DG9er1aj6oaypS3eBwCoGYW52WUKAJHLhGa40=",
+        "role": "publisher"
+      }
+    },
+    "roles": {
+      "publisher": {
+        "keyids": [
+          "sha256:88f1f606d5b4e854fbb454bc0ef5e363fd05aee67010eee71507e8029f9950aa"
+        ],
+        "threshold": 1
+      },
+      "root": {
+        "keyids": [
+          "sha256:607357564a982cafcc956386f5ada12625bca3bb28730464b7025f01d8bacd46"
+        ],
+        "threshold": 1
+      }
+    },
+    "type": "root",
+    "version": 1
+  }
+}
