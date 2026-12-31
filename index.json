@@ -2,12 +2,12 @@
   "signatures": [
     {
       "keyid": "sha256:88f1f606d5b4e854fbb454bc0ef5e363fd05aee67010eee71507e8029f9950aa",
-      "sig": "1kcnes8rCp24ymmzz2UPpb1A4DA9tjUl0Eofrmu6WhQYEfvZNcfUV7djf0pIFaboxcrrEjqcrsBw+tB+7xhiBQ=="
+      "sig": "JjNBRdpnWmtw44LExU/+aLepN6GCFRwKZDY7KxyR6GV8YCGOwRseI1BAYQ/0OpyVgiyKd2ZuUD+ywOAvshO8Dw=="
     }
   ],
   "signed": {
     "channel": "public",
-    "expires": "2026-12-30T11:05:27.271692+00:00",
+    "expires": "2027-09-30T00:00:00+00:00",
     "packages": [
       {
         "channel": "public",
@@ -35,6 +35,7 @@
             "graph_plugins": 0,
             "knowledge": 0,
             "limen": false,
+            "mcp_capabilities": 0,
             "services": 0,
             "vit_capabilities": 0
           }
@@ -77,6 +78,7 @@
             "graph_plugins": 0,
             "knowledge": 0,
             "limen": false,
+            "mcp_capabilities": 0,
             "services": 0,
             "vit_capabilities": 0
           }
@@ -91,6 +93,6 @@
       }
     ],
     "type": "index",
-    "version": 1790852727
+    "version": 1798729633
   }
 }
